@@ -1,0 +1,128 @@
+CHEMICAL HANDLING & HAZARDOUS MATERIALS SAFETY
+Document ID: EHS-015 | Revision: 3.1 | Effective Date: 2024-03-01
+Department: Environment, Health & Safety (EHS) | OSHA Reference: 29 CFR 1910.1200
+
+1. PURPOSE
+This procedure establishes requirements for the safe receipt, storage, handling, use, and disposal
+of hazardous chemicals to protect workers and the environment from chemical hazards.
+
+2. HAZARD COMMUNICATION (HazCom) OVERVIEW
+2.1 All chemical containers must be clearly labelled with:
+    - Product name / chemical identity
+    - Signal word (DANGER or WARNING)
+    - Hazard pictogram(s)
+    - Hazard statements
+    - Precautionary statements
+    - Supplier/manufacturer name and address
+
+2.2 Safety Data Sheets (SDS)
+    - SDS must be available for every chemical used on site
+    - SDS library is located on the EHS intranet portal: http://intranet/sds
+    - Printed SDS binders are maintained in each work area
+    - Workers must review SDS before handling any new chemical
+
+3. PERSONAL PROTECTIVE EQUIPMENT (PPE) FOR CHEMICAL HANDLING
+Minimum PPE requirements based on chemical hazard level:
+
+Level 1 – Low hazard (cleaning agents, lubricants):
+  - Safety glasses
+  - Chemical-resistant gloves (nitrile)
+  - Lab coat or long sleeves
+
+Level 2 – Moderate hazard (solvents, acids < 10% concentration):
+  - Chemical splash goggles
+  - Face shield (if splash risk)
+  - Nitrile or neoprene gloves
+  - Chemical-resistant apron
+  - Closed-toe shoes
+
+Level 3 – High hazard (strong acids/bases, flammables, toxics):
+  - Full face shield + chemical goggles
+  - Double gloves (inner: nitrile, outer: neoprene or butyl)
+  - Chemical-resistant suit (Tyvek or equivalent)
+  - Chemical-resistant boots or boot covers
+  - Respiratory protection (consult EHS for correct respirator)
+
+Level 4 – Immediately Dangerous to Life or Health (IDLH):
+  - Self-Contained Breathing Apparatus (SCBA)
+  - Fully encapsulated chemical-resistant suit
+  - Must use buddy system; minimum 2 trained personnel
+
+4. CHEMICAL STORAGE REQUIREMENTS
+4.1 Segregation Rules (incompatible chemicals must NEVER be stored together):
+    - Flammable liquids: Flammable storage cabinet; away from ignition sources
+    - Oxidizers: Separate from flammables by minimum 3 m or fire-rated wall
+    - Corrosives (acids): Separate from bases; corrosive storage cabinet
+    - Corrosives (bases): Separate from acids and flammables
+    - Peroxides: Refrigerated approved storage; date-coded; inspect monthly
+    - Cryogenics: Insulated, ventilated storage with oxygen monitors
+
+4.2 Container Requirements:
+    - All containers must remain labelled at all times
+    - Secondary containment required for containers > 4 L
+    - Flammable liquids: Approved safety cans only; no more than 40 L per work area
+    - Damaged or leaking containers: Isolate and notify EHS immediately
+
+4.3 Flammable / Combustible Storage:
+    - Flammable storage rooms: Explosion-proof electrical; bonding and grounding required
+    - No smoking, open flames, or hot work within 10 m of flammable storage
+    - Quantities above 40 L require dedicated flammable storage room or cabinet
+
+5. CHEMICAL SPILL RESPONSE PROCEDURES
+5.1 Minor Spill (< 1 L of non-IDLH substance, trained personnel can handle):
+    Step 1: Alert nearby coworkers and clear the immediate area.
+    Step 2: Don appropriate PPE before approaching the spill.
+    Step 3: Contain the spill with absorbent material from the spill kit (nearest cabinet).
+    Step 4: Apply absorbent from the outer edge inward to prevent spreading.
+    Step 5: Collect contaminated absorbent in a labelled, compatible waste container.
+    Step 6: Clean the surface with appropriate neutralising agent if required.
+    Step 7: Complete a Spill Report (Form EHS-SP-01) within 24 hours.
+    Step 8: Dispose of waste material through the EHS Hazardous Waste programme.
+
+5.2 Major Spill (> 1 L, IDLH substance, or any unknown chemical):
+    Step 1: EVACUATE the immediate area; activate fire alarm if necessary.
+    Step 2: Call Emergency Line: Ext. 5000 or 911.
+    Step 3: Do NOT attempt to clean up without full PPE and authorisation.
+    Step 4: Isolate the area; prevent spill from entering drains or waterways.
+    Step 5: Stay upwind of the spill; remove contaminated clothing immediately.
+    Step 6: Wait for Hazmat response team or emergency services.
+
+5.3 Chemical Splash to Skin or Eyes:
+    - Skin: Remove contaminated clothing immediately; flush affected area with water for minimum 15 minutes.
+    - Eyes: Immediately use eyewash station; flush for minimum 15 minutes; hold eyelids open.
+    - Seek medical attention after first aid even if no pain is felt.
+    - Call Poison Control: 1-800-222-1222
+
+6. CHEMICAL WASTE DISPOSAL
+6.1 All chemical waste must be disposed of through the EHS Hazardous Waste programme.
+6.2 Accumulate waste in compatible, labelled containers at designated Satellite Accumulation Areas (SAA).
+6.3 SAA containers must be: closed when not adding waste; labelled with "Hazardous Waste," contents, and start date.
+6.4 When container is full or after 3 days of accumulation, contact EHS for pickup.
+6.5 NEVER pour chemicals down drains unless SDS explicitly permits and EHS approves.
+
+7. PROHIBITED ACTIONS
+- Mouth pipetting of any chemical
+- Smelling, tasting, or skin testing unknown chemicals
+- Storing food or beverages in chemical work areas
+- Using chemical containers as food/beverage vessels
+- Leaving containers open when not actively dispensing
+- Handling chemicals alone when working with IDLH substances
+
+8. CHEMICAL INVENTORY AND REPORTING
+8.1 All departments must maintain an accurate chemical inventory.
+8.2 Inventory updated quarterly and submitted to EHS.
+8.3 Reportable Quantities: EHS notified before purchasing chemicals in quantities exceeding regulatory thresholds.
+8.4 New chemicals: Submit Chemical Approval Form (EHS-CA-01) to EHS before introduction.
+
+9. EMERGENCY CONTACTS
+- Site Emergency: Ext. 5000 / 911
+- EHS Department: Ext. 5200
+- Poison Control Center: 1-800-222-1222
+- National Chemical Emergency Centre: 1-800-424-8802
+
+10. RELATED DOCUMENTS
+- Hazard Communication Programme (EHS-010)
+- PPE Selection Guide (EHS-020)
+- Respiratory Protection Programme (EHS-025)
+- Hazardous Waste Management Procedure (EHS-040)
+- Emergency Evacuation Procedures (EHS-001)

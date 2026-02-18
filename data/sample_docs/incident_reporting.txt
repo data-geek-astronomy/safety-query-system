@@ -1,0 +1,166 @@
+INCIDENT REPORTING AND INVESTIGATION PROCEDURE
+Document ID: EHS-030 | Revision: 4.0 | Effective Date: 2024-01-10
+Department: Environment, Health & Safety (EHS) | OSHA Reference: 29 CFR 1904
+
+1. PURPOSE
+This procedure ensures all workplace incidents (injuries, illnesses, near-misses, and property damage)
+are promptly reported, documented, and investigated to prevent recurrence and comply with regulatory requirements.
+
+2. SCOPE
+Applies to all employees, contractors, temporary workers, and visitors who experience or witness a
+workplace incident on company property or during company-related activities.
+
+3. DEFINITIONS
+Incident: Any unplanned event that results in, or had the potential to result in, injury, illness,
+          property damage, or environmental impact.
+Near-Miss: An incident with no injury or damage but which had the potential to cause harm.
+First Aid Case: Minor injury/illness treatable with basic first aid; no medical treatment required.
+Recordable Incident: Work-related injury/illness requiring medical treatment beyond first aid,
+                     restricted duty, job transfer, loss of consciousness, or days away from work.
+Lost Time Incident (LTI): Injury/illness resulting in any day(s) missed from work beyond the day of injury.
+Property Damage Incident: Unplanned damage to equipment, vehicles, or company property.
+
+4. INCIDENT REPORTING REQUIREMENTS
+
+4.1 Immediate Notification (within 15 minutes):
+All incidents involving any of the following must be reported immediately to the supervisor AND to EHS:
+- Injuries requiring emergency medical treatment (call 911 first)
+- Fatality or hospitalisation of any employee
+- Loss of consciousness
+- Amputation, eye loss, or fracture of major bone
+- Significant property damage (> $1,000)
+- Hazardous material release
+- Fire or explosion
+
+OSHA Reporting Requirements:
+- Fatality: Report to OSHA within 8 hours
+- Hospitalisation, amputation, or eye loss: Report to OSHA within 24 hours
+OSHA Reporting Number: 1-800-321-OSHA (6742)
+
+4.2 All Incidents – Same Day Reporting:
+- All other injuries, illnesses, near-misses, and property damage must be reported the same day.
+- Supervisor must complete Supervisor Incident Report (Form EHS-IR-02) within 4 hours.
+- Employee must complete Employee Incident Statement (Form EHS-IR-03) within 8 hours.
+
+4.3 Near-Miss Reporting:
+- Encouraged and strongly promoted – near-misses are learning opportunities.
+- No disciplinary action for good-faith near-miss reporting.
+- Use Near-Miss Report Form (EHS-IR-04) or submit anonymously via EHS Intranet portal.
+
+5. STEP-BY-STEP INCIDENT REPORTING PROCESS
+
+STEP 1: Ensure Safety
+- If medical emergency, call 911 immediately.
+- Secure the area to prevent further injury.
+- Activate first aid response; accompany injured person to medical facility if needed.
+
+STEP 2: Notify Supervisor Immediately
+- Verbal notification to direct supervisor within 15 minutes of incident.
+- Supervisor notifies EHS Department: Ext. 5200.
+
+STEP 3: Preserve the Scene
+- Do not disturb or clean the incident scene until EHS completes initial investigation.
+- Exception: Scene may be altered only if necessary to prevent further injury or comply with emergency services.
+- Document scene with photographs before any clean-up.
+
+STEP 4: Complete Incident Forms
+Employee:
+  - Employee Incident Statement (EHS-IR-03): What happened, where, when, contributing factors.
+  - Submit to supervisor within 8 hours.
+
+Supervisor:
+  - Supervisor Incident Report (EHS-IR-02): Full description, root cause assessment, immediate corrective actions.
+  - Submit to EHS within 4 hours.
+
+EHS:
+  - EHS Incident Record (EHS-IR-01): Full regulatory documentation, OSHA 300 log entry.
+  - Completed by EHS within 24 hours.
+
+STEP 5: Medical Treatment
+- Work-related injuries/illnesses must be evaluated by the on-site clinic or designated occupational physician.
+- Employee must authorise medical information sharing with EHS and HR as required by law.
+- First Aid treatment only: Document on First Aid Log (EHS-IR-05); medical treatment not required.
+- Medical treatment required: Recordable incident; must be entered on OSHA 300 log.
+
+STEP 6: Incident Investigation
+
+6. INCIDENT INVESTIGATION
+
+6.1 Investigation Levels:
+Level 1 – First Aid / Minor Near-Miss: Supervisor investigates within 24 hours.
+Level 2 – Recordable Injury / Significant Near-Miss / Property Damage > $5,000:
+          Supervisor + EHS investigate within 48 hours.
+Level 3 – Lost Time Injury / Major Near-Miss / Property Damage > $25,000:
+          Cross-functional team + EHS + Senior Management within 72 hours.
+Level 4 – Fatality / Catastrophic Event:
+          Executive leadership + EHS + Legal; external investigation may be required.
+
+6.2 Root Cause Analysis (RCA):
+All Level 2+ incidents require formal RCA using the 5-Why method or Fishbone (Ishikawa) diagram.
+RCA must identify:
+- Immediate cause (the direct cause of the incident)
+- Contributing causes (conditions that allowed the immediate cause to occur)
+- Root causes (fundamental organisational or systemic issues)
+
+6.3 Corrective and Preventive Actions (CAPA):
+- Every investigation must produce CAPA items with: description, responsible person, due date.
+- CAPA tracked on EHS CAPA Log (EHS-IR-06); reviewed at monthly EHS meetings.
+- Effectiveness of CAPA verified within 90 days of implementation.
+
+7. OSHA RECORDKEEPING (29 CFR 1904)
+
+7.1 OSHA 300 Log (Log of Work-Related Injuries and Illnesses):
+- Maintained by EHS for the current calendar year.
+- Entries made within 7 calendar days of learning of a recordable incident.
+- Retained for 5 years after the year they cover.
+
+7.2 OSHA 301 Form (Injury and Illness Incident Report):
+- Completed for every recordable incident.
+- Retained for 5 years.
+
+7.3 OSHA 300A Summary:
+- Posted from February 1 to April 30 each year in a prominent location.
+- Must be certified by a company executive.
+
+7.4 Employee Rights:
+- Employees may access their own OSHA 301 and the OSHA 300 log at any time.
+- Employees have the right to report injuries and illnesses without fear of retaliation.
+- Retaliation for reporting is prohibited and subject to disciplinary action.
+
+8. WORKERS' COMPENSATION
+- All work-related injuries requiring medical treatment must be reported to HR for Workers' Compensation.
+- Contact HR Workers' Comp Coordinator: Ext. 5600 within 24 hours of any recordable incident.
+- Employee must use company-designated medical providers (list available from HR).
+- Return-to-work programme offered: modified duty assignments available during recovery.
+
+9. INCIDENT RATE TRACKING AND REVIEW
+- Total Recordable Incident Rate (TRIR) and Lost Time Incident Rate (LTIR) tracked monthly.
+- Performance reported to senior leadership monthly; presented to Safety Committee quarterly.
+- TRIR = (Number of recordable incidents × 200,000) / Total hours worked
+- Industry benchmarking: TRIR target ≤ 1.5 (industry average varies by sector)
+
+10. ANTI-RETALIATION POLICY
+The company strictly prohibits retaliation against any employee who:
+- Reports a workplace injury, illness, or near-miss
+- Exercises their right to a safe workplace
+- Participates in an incident investigation
+
+Violations of this policy may result in disciplinary action up to termination.
+
+11. FORMS REFERENCE
+- EHS-IR-01: EHS Incident Record (EHS completes)
+- EHS-IR-02: Supervisor Incident Report (supervisor completes within 4 hours)
+- EHS-IR-03: Employee Incident Statement (employee completes within 8 hours)
+- EHS-IR-04: Near-Miss Report Form (anonymous submission available)
+- EHS-IR-05: First Aid Log
+- EHS-IR-06: CAPA Tracking Log
+
+All forms available on EHS Intranet: http://intranet/ehs-forms
+
+12. CONTACTS
+- Emergency / Life-Threatening: 911
+- EHS Department (all incidents): Ext. 5200
+- Site Safety Manager: Ext. 5205
+- On-Site Medical Clinic: Ext. 5400
+- HR Workers' Compensation: Ext. 5600
+- OSHA Reporting Hotline: 1-800-321-6742

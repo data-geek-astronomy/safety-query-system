@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.py[cod]
+*.pyo
+chroma_db/
+data/documents/
+data/safety_system.db
+.DS_Store
+*.egg-info/
+dist/
+build/
+.venv/
+venv/

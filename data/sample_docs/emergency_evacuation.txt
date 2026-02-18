@@ -1,0 +1,107 @@
+EMERGENCY EVACUATION PROCEDURES
+Document ID: EHS-001 | Revision: 4.2 | Effective Date: 2024-01-15
+Department: Environment, Health & Safety (EHS)
+
+1. PURPOSE AND SCOPE
+This procedure establishes standardised emergency evacuation protocols for all facility personnel,
+contractors, and visitors. It applies to all buildings and outdoor work areas on company premises.
+
+2. TYPES OF EMERGENCIES REQUIRING EVACUATION
+- Fire or smoke detected in any area
+- Explosion or threat of explosion
+- Gas leak or hazardous chemical release
+- Structural damage or collapse risk
+- Bomb threat or security emergency
+- Natural disaster (earthquake, tornado)
+- Utility failure creating immediate danger
+
+3. ALARM SYSTEMS
+3.1 Fire Alarm Signal: Continuous horn or bell
+3.2 Chemical Release Alarm: Alternating horn pattern (three short blasts, one long)
+3.3 All-Clear Signal: Steady, single tone lasting 30 seconds
+
+When any evacuation alarm sounds, ALL personnel must evacuate immediately without exception.
+Do NOT stop to collect personal belongings or shut down equipment unless it can be done within 10 seconds.
+
+4. EVACUATION ROUTES
+4.1 Primary Routes
+- Building A: Use stairwells 1 or 2 (never use elevators during emergencies)
+- Building B: Use north or south fire exits
+- Warehouse: Use dock doors 1–4 or emergency exit on west wall
+- Office Tower: Descend to ground floor via enclosed stairwells; exit through lobby
+
+4.2 Secondary Routes (if primary blocked)
+- All buildings: Emergency exit doors marked with illuminated green signs
+- Roof access: Only as last resort; contact emergency services immediately
+
+4.3 Routes for Personnel with Disabilities
+- Designated Areas of Rescue Assistance (ARA) are located in every stairwell landing
+- Floor wardens will assist mobility-impaired individuals to ARAs and notify emergency responders
+- Do not attempt to carry disabled individuals down stairs unless there is immediate life-threatening danger
+
+5. ASSEMBLY POINTS
+All personnel must proceed directly to their designated assembly point:
+- Building A staff: Parking Lot C (north end, beside flagpole)
+- Building B staff: East lawn, adjacent to gate 3
+- Warehouse staff: Gravel area east of loading dock 5
+- Office Tower staff: Parking Lot A (west side, minimum 100 m from building)
+- Contractors: Report to host employee at respective assembly point
+
+Assembly points are marked with green/white ASSEMBLY POINT signs and painted ground markers.
+
+6. FLOOR WARDEN RESPONSIBILITIES
+Each floor has a designated Floor Warden (orange vest) and a Deputy Warden (yellow vest).
+Warden duties:
+a) Sound verbal alarm and direct occupants to nearest exit
+b) Sweep all offices, restrooms, and meeting rooms on their floor
+c) Assist persons with disabilities to Area of Rescue Assistance
+d) Close (do not lock) all office and fire doors when leaving
+e) Carry the floor emergency contact list and visitor log
+f) Report headcount to Emergency Coordinator at assembly point
+g) Do NOT re-enter building until given all-clear by Emergency Coordinator
+
+7. PERSONNEL ACCOUNTABILITY
+7.1 All supervisors must account for every member of their team at the assembly point.
+7.2 Visitor escorts are responsible for their visitors.
+7.3 Report any missing persons IMMEDIATELY to the Emergency Coordinator.
+7.4 Emergency Coordinator (Site Safety Manager) will provide headcount to first responders.
+
+8. ELEVATOR USE PROHIBITION
+Elevators must NEVER be used during any emergency evacuation. Elevator shafts can act as
+chimneys in a fire, and power failure may trap occupants. Personnel must use stairwells only.
+
+9. SPECIAL AREAS
+9.1 Server Room / Data Center: Designated personnel only; activate suppression system and evacuate.
+9.2 Laboratory Areas: Secure active experiments if possible within 30 seconds; shut fume hoods.
+9.3 Kitchen / Cafeteria: Turn off all cooking equipment immediately before evacuating.
+
+10. VISITOR AND CONTRACTOR POLICY
+All visitors and contractors must be briefed on evacuation routes upon arrival. Visitor passes
+include emergency exit map. Contractors are responsible for evacuating their own personnel and
+reporting headcount to the main contractor's site supervisor.
+
+11. POST-EVACUATION PROCEDURES
+- Do not re-enter any building until Emergency Coordinator or Incident Commander gives all-clear
+- Account for all personnel and report discrepancies immediately
+- Provide first aid to injured personnel; call 911 for serious injuries
+- Preserve the accident scene for investigation where safe to do so
+- Complete an Incident Report Form within 24 hours (Form EHS-IR-01)
+
+12. DRILLS AND TRAINING
+- Full evacuation drills conducted twice yearly (unannounced)
+- Floor wardens trained annually; recertification required
+- New employee evacuation briefing within first week of employment
+- Drill results documented and reviewed by EHS committee
+
+13. EMERGENCY CONTACTS
+- Emergency Services: 911
+- Site Emergency Coordinator: Ext. 5000 (24/7)
+- Facilities / Maintenance: Ext. 5100
+- EHS Department: Ext. 5200
+- Security Office: Ext. 5300
+
+14. RELATED DOCUMENTS
+- Fire Prevention Plan (EHS-002)
+- Chemical Spill Response Procedure (EHS-015)
+- Incident Investigation Procedure (EHS-030)
+- Emergency Response Plan (EHS-100)

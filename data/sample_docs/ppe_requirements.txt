@@ -1,0 +1,157 @@
+PERSONAL PROTECTIVE EQUIPMENT (PPE) REQUIREMENTS
+Document ID: EHS-020 | Revision: 5.0 | Effective Date: 2024-02-01
+Department: Environment, Health & Safety (EHS) | OSHA Reference: 29 CFR 1910.132–138
+
+1. PURPOSE AND POLICY
+The company is committed to providing a safe workplace. When engineering and administrative
+controls cannot adequately protect employees from workplace hazards, Personal Protective Equipment
+(PPE) must be used. PPE is the last line of defence, not a substitute for hazard elimination.
+
+2. PPE HAZARD ASSESSMENT
+Before any task requiring PPE, a hazard assessment must be completed using Form EHS-PPE-HA-01.
+The assessment must identify:
+- Physical, chemical, radiological, and biological hazards present
+- Body parts at risk (eyes, head, hands, feet, respiratory system, etc.)
+- Appropriate PPE type and specification for each hazard
+
+3. EYE AND FACE PROTECTION (ANSI Z87.1)
+
+3.1 Safety Glasses (minimum for all production areas):
+    - Required in all manufacturing, maintenance, and laboratory areas
+    - Must meet ANSI Z87.1 impact resistance standard
+    - Side shields required where flying debris is possible
+
+3.2 Chemical Splash Goggles:
+    - Required when working with liquid chemicals, biological agents, or infectious materials
+    - Indirect ventilation design to prevent splash ingress
+    - Must seal against face; prescription eyewear must use OTG (over-the-glasses) model
+
+3.3 Face Shields:
+    - Required in addition to safety glasses or goggles when:
+      - Working with pressurised systems (> 30 psi)
+      - Grinding or cutting operations generating heavy sparks or debris
+      - Handling large volumes (> 1 L) of corrosive chemicals
+      - Welding inspection (use with welding shield when near active welding)
+
+3.4 Welding Shields:
+    - Shade 10 minimum for arc welding; shade 5 for gas welding/cutting
+    - Auto-darkening helmets must be tested before each shift
+
+4. HEAD PROTECTION (ANSI Z89.1)
+
+4.1 Hard Hats – Class E (Electrical, 20,000V rated):
+    Required in:
+    - Warehouse and loading dock areas
+    - Construction and renovation zones
+    - Areas with overhead work or suspended loads
+    - Around energised electrical equipment > 50V
+
+4.2 Bump Caps:
+    - Acceptable only where hard hat is not required but low overhead hazard exists
+    - NOT acceptable where falling object or electrical hazard present
+
+4.3 Inspection and Replacement:
+    - Inspect hard hat before each use for cracks, dents, or UV degradation
+    - Replace hard hat every 5 years (from manufacture date stamped inside)
+    - Replace immediately after any significant impact, even if no visible damage
+
+5. HEARING PROTECTION (OSHA 29 CFR 1910.95)
+
+5.1 Hearing Protection Zones (marked with yellow and black signage):
+    - > 85 dBA (8-hour TWA): Hearing protection required (mandatory)
+    - > 100 dBA: Double protection required (earplugs + earmuffs)
+
+5.2 Earplugs (foam, NRR 29 minimum):
+    - Insert correctly: roll into small cylinder, pull ear up and back, insert, hold 30 seconds
+    - Disposable: use once and discard
+    - Reusable: clean with mild soap and water; replace when hard, cracked, or dirty
+
+5.3 Earmuffs (NRR 25 minimum):
+    - Check seal against head; spectacles/glasses reduce effectiveness
+    - Clean cushions weekly; replace cushions every 6 months or when damaged
+
+6. HAND PROTECTION (ANSI/ISEA 105)
+
+6.1 Glove Selection Guide:
+    Hazard Type          | Recommended Glove
+    ---------------------|------------------------------------------
+    Cut/abrasion         | Cut-resistant (ANSI A4 minimum for handling sheet metal)
+    Chemical (general)   | Nitrile (8 mil minimum thickness)
+    Chemical (solvents)  | Butyl rubber or neoprene
+    Chemical (strong acids/bases) | Neoprene or PVC, 15 mil minimum
+    Heat (up to 250°C)   | Leather or Kevlar heat-resistant
+    Heat (> 250°C)       | Aluminised or cryogenic gloves
+    Electrical           | Insulating rubber gloves (ASTM D120); Class 00–4 based on voltage
+    Biological/bloodborne| Latex or nitrile; double glove for high-exposure tasks
+
+6.2 Glove Inspection:
+    - Inspect gloves before each use for punctures, cracks, or chemical permeation
+    - Inflate method: Fold cuff to trap air; squeeze; check for leaks
+    - Electrical insulating gloves: Air test before every use; retest every 6 months by certified lab
+
+7. FOOT PROTECTION (ASTM F2412/F2413)
+
+7.1 Safety Boots/Shoes – Required in:
+    - All production, warehouse, and maintenance areas
+    - Minimum: Steel or composite toe cap, ASTM I/75 impact resistance
+    - Slip-resistant sole (SRC-rated recommended on wet floors)
+
+7.2 Additional Foot Protection:
+    - Metatarsal guards: Areas with risk of heavy falling objects (foundry, press operations)
+    - Electrical hazard (EH) rated boots: All areas with energised electrical exposure
+    - Chemical-resistant boots or boot covers: When handling bulk chemicals or spill response
+
+8. RESPIRATORY PROTECTION (OSHA 29 CFR 1910.134)
+
+8.1 Respirator use requires:
+    a) Medical clearance (annual questionnaire, physician review if required)
+    b) Fit testing (annual, OSHA-accepted method: qualitative or quantitative)
+    c) Training on use, limitations, maintenance, and storage
+
+8.2 Respirator Types:
+    - N95 Filtering Facepiece: Airborne particles (≥ 95% filter efficiency); NOT for chemicals/gases
+    - Half-face APF with P100 cartridges: Dusts, mists, and fumes (APF = 10)
+    - Full-face APF with combination cartridges: Gases, vapours, and particles (APF = 50)
+    - Powered Air-Purifying Respirator (PAPR): Where full-face is insufficient; APF = 25–1000
+    - Self-Contained Breathing Apparatus (SCBA): IDLH atmospheres; oxygen-deficient (<19.5% O₂)
+
+8.3 Cartridge Change Schedule: Cartridges must be changed per manufacturer schedule or at end of shift.
+    Never use cartridges past expiry or if any odour/taste detected through respirator.
+
+9. FALL PROTECTION (OSHA 29 CFR 1926.502)
+
+9.1 Required for all work at heights ≥ 1.8 m (6 ft) above lower level.
+
+9.2 Full Body Harness:
+    - Inspect before every use: check webbing, buckles, D-rings, and stitching
+    - D-ring must be centred on upper back
+    - Connect only to certified anchor points (rated ≥ 5,000 lb per worker)
+    - Self-retracting lanyard (SRL) preferred over energy-absorbing lanyard
+
+9.3 Calculating Fall Clearance:
+    Minimum clearance = lanyard length + deceleration distance (1.8 m) + worker height (add 0.3 m safety margin)
+    Example: 1.8 m lanyard → 1.8 + 1.8 + 1.8 = 5.4 m minimum clearance required below anchor
+
+10. HIGH-VISIBILITY (HI-VIS) CLOTHING (ANSI/ISEA 107)
+
+- Class 1 (vest only): Pedestrian areas, low-speed vehicle zones
+- Class 2 (vest + sleeves or jacket): All outdoor work near traffic, forklifts, or cranes
+- Class 3 (full garment): Highway work, active construction sites, flagging operations
+
+11. PPE MAINTENANCE AND STORAGE
+- Store PPE in a clean, dry location away from direct sunlight and chemicals
+- Inspect all PPE before each use; remove and replace damaged items immediately
+- Do not modify or alter any PPE
+- Shared PPE must be cleaned and sanitised between users
+
+12. PPE TRAINING
+All employees must receive PPE training before initial assignment and when:
+- PPE type or work conditions change
+- Employee demonstrates improper use
+
+Training covers: PPE purpose, selection, use, limitations, care, and replacement.
+
+13. CONTACTS
+- EHS PPE Programme Manager: Ext. 5210
+- Industrial Hygiene: Ext. 5215
+- Medical Clinic: Ext. 5400

@@ -1,0 +1,156 @@
+LOCKOUT / TAGOUT (LOTO) ENERGY CONTROL PROCEDURE
+Document ID: EHS-035 | Revision: 6.0 | Effective Date: 2024-01-20
+Department: Environment, Health & Safety (EHS) | OSHA Reference: 29 CFR 1910.147
+
+1. PURPOSE
+This procedure establishes requirements for the control of hazardous energy during servicing
+and maintenance of machines and equipment. It protects employees from the unexpected energisation,
+start-up, or release of stored energy.
+
+IMPORTANT: Failure to follow LOTO procedures is a LIFE-THREATENING violation. Disciplinary action
+up to and including immediate termination applies to violations of this procedure.
+
+2. SCOPE
+This procedure applies to all employees, contractors, and visitors who:
+- Perform service or maintenance on machines or equipment
+- Work near machines or equipment undergoing servicing
+- Are exposed to hazardous energy during their work
+
+3. TYPES OF HAZARDOUS ENERGY
+- Electrical (AC/DC)
+- Hydraulic (fluid pressure)
+- Pneumatic (compressed air/gas)
+- Mechanical (springs, gravity, rotating parts)
+- Thermal (steam, hot surfaces > 60°C)
+- Chemical (process piping under pressure)
+- Gravitational potential energy (suspended loads, elevated parts)
+
+4. DEFINITIONS
+Authorised Employee: A person who implements the energy control procedure (locks out/tags out).
+Affected Employee: An employee whose job requires operating a locked-out machine.
+Lockout Device: A physical restraint (padlock) that keeps an energy-isolating device in the safe position.
+Tagout Device: A warning tag attached to an energy-isolating device indicating it may not be operated.
+Zero Energy State: The condition of a machine when all energy sources are isolated and residual energy dissipated.
+
+5. LOTO EQUIPMENT
+Each Authorised Employee must be issued a personal LOTO kit containing:
+- Personal padlock with unique key (only that employee holds the key)
+- Lockout hasp (for multiple lock capability)
+- Lockout tags (pre-printed "Danger – Do Not Operate")
+- Lockout stations contain: circuit breaker lockouts, valve lockouts, plug lockouts, cable lockouts
+
+LOTO equipment must NEVER be used for any purpose other than energy control.
+
+6. LOCKOUT / TAGOUT PROCEDURE – STEP BY STEP
+
+STEP 1: PREPARE FOR SHUTDOWN
+a) Identify all energy sources (refer to machine-specific LOTO procedure card, posted on equipment).
+b) Notify all affected employees that maintenance is beginning.
+c) Identify types and magnitudes of energy and understand hazards.
+
+STEP 2: NOTIFY AFFECTED EMPLOYEES
+- Inform all workers in the area that the machine will be shut down and locked out.
+- Post "Machine Under Maintenance" notice at the operator's control station.
+
+STEP 3: SHUT DOWN THE MACHINE
+- Use normal stopping procedure (push stop button, close valve, etc.).
+- Bring equipment to a complete stop.
+
+STEP 4: ISOLATE THE ENERGY SOURCE(S)
+- De-energise all energy isolation devices (disconnect switches, circuit breakers, valves).
+- Move energy-isolating devices to the OPEN or OFF (safe) position.
+- For multiple energy sources, isolate ALL sources before applying lockout devices.
+
+STEP 5: APPLY LOCKOUT/TAGOUT DEVICE(S)
+- Each Authorised Employee applies their own personal padlock to every energy isolation point.
+- Attach lockout tag to each lock identifying: employee name, date, department, contact number.
+- If energy-isolating device cannot accommodate a lock, use a tagout device only (must be equally effective).
+- Tagout devices must be: capable of withstanding 50 lb pull force; non-reusable; standardised colour.
+
+STEP 6: RELEASE / RESTRAIN STORED ENERGY
+- Electrical: Discharge capacitors; test for voltage with a calibrated meter.
+- Hydraulic/Pneumatic: Bleed and drain lines; relieve pressure to zero.
+- Mechanical springs: Block, pin, or otherwise restrain.
+- Gravity: Block suspended parts so they cannot fall; lower to lowest position if possible.
+- Thermal: Allow to cool; drain hot liquids to safe level.
+- Verify ALL stored energy is dissipated or restrained before proceeding.
+
+STEP 7: VERIFY ZERO ENERGY STATE (LOCKOUT VERIFICATION)
+- Attempt to start the machine using normal start control (push-button, switch) — it must NOT start.
+- Use appropriate test instruments (multimeter, pressure gauge) to verify zero energy.
+- Return controls to OFF position after test.
+- Confirm with co-workers that machine is safe before work begins.
+
+STEP 8: PERFORM MAINTENANCE / SERVICE WORK
+- Work may now be performed safely within the zero energy state.
+- If you must leave the work area, your personal lock must remain on the isolation point.
+- Never leave equipment partially serviced without locks applied.
+
+7. RESTORING EQUIPMENT TO SERVICE (LOCKOUT REMOVAL)
+
+STEP 1: Ensure work is complete; remove all tools, materials, and foreign objects from machine.
+STEP 2: Ensure all guards and safety devices are reinstalled.
+STEP 3: Ensure all employees are safely positioned and notified of restart.
+STEP 4: Each Authorised Employee removes their own personal lock and tag.
+        (NO ONE else may remove another person's lock except under Emergency Removal Procedure below.)
+STEP 5: Notify affected employees that the lockout has been removed.
+STEP 6: Restore energy sources in reverse order of isolation.
+STEP 7: Verify machine operates correctly before returning to production.
+
+8. GROUP LOCKOUT (MULTIPLE AUTHORISED EMPLOYEES)
+When multiple employees must work on the same equipment:
+a) A primary Authorised Employee locks out all energy isolation points on a Group Lockout Hasp.
+b) EVERY participating employee attaches their own personal padlock to the hasp.
+c) Each employee removes only their own lock when their portion of work is complete.
+d) Equipment remains locked out until ALL personal locks are removed.
+
+9. SHIFT CHANGE LOCKOUT
+When maintenance spans multiple shifts:
+a) Incoming employee applies their lock before outgoing employee removes theirs (continuity maintained).
+b) Supervisor coordinates shift-change lockout to ensure no gap in protection.
+c) Log all shift-change lockouts in the Shift Lockout Log maintained at the energy isolation point.
+
+10. EMERGENCY LOCK REMOVAL PROCEDURE
+Only a supervisor may authorise emergency removal of another employee's lock when:
+- The employee is unreachable (not on-site, incapacitated, or missing)
+- A genuine emergency situation exists
+
+Emergency removal steps:
+a) Document all attempts to contact the employee.
+b) Obtain written authorisation from Department Manager and EHS Manager.
+c) Verify employee is not in danger zone before removing lock.
+d) Notify employee that lock was removed before their next shift.
+e) Investigate and document reason for emergency removal.
+
+11. CONTRACTORS AND OUTSIDE PERSONNEL
+- Contractors must follow this procedure or their equivalent procedure (if equally protective).
+- Company LOTO Coordinator must review contractor procedures before work begins.
+- Contractors must be informed of company energy hazards and LOTO requirements.
+- Coordinate lockout when both company and contractor employees work on same equipment.
+
+12. EQUIPMENT-SPECIFIC LOTO PROCEDURES
+Machine-specific LOTO procedures are posted on each piece of equipment and include:
+- Equipment identification (name, ID, location)
+- All energy sources with locations and magnitudes
+- Type and magnitude of energy
+- Steps to achieve zero energy state with photos/diagrams
+
+List of equipment with LOTO procedure cards available on EHS intranet: http://intranet/loto
+
+13. ANNUAL PERIODIC INSPECTION
+LOTO procedures are audited annually by EHS. Inspections verify:
+- Procedures are current and accurate
+- Employees are following procedures correctly
+- LOTO devices are in good condition
+
+Employees found not following LOTO receive immediate retraining; repeat violations = disciplinary action.
+
+14. TRAINING
+- All Authorised and Affected Employees trained before performing or working near LOTO
+- Training refreshed annually
+- Retraining required when: new hazards introduced, deviations from procedure observed, procedures revised
+
+15. CONTACTS
+- EHS LOTO Programme Coordinator: Ext. 5205
+- EHS Emergency Line: Ext. 5000
+- Site Maintenance Manager: Ext. 5150
